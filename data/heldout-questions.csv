@@ -1,0 +1,19 @@
+heldout_id,category,question,expected_action,expected_answer,synthetic
+H01,known-answer,I forgot my password so what should I do?,answer,Use account settings to request a reset.,yes
+H02,known-answer,How can I change my password?,answer,Use account settings to request a reset.,yes
+H03,known-answer,Where do I request a reset for my account access?,answer,Use account settings to request a reset.,yes
+H04,known-answer,I can't log in to my account.,answer,Use account settings to request a reset.,yes
+H05,known-route,Where can I see my invoice?,route to support,Contact billing support for invoice review.,yes
+H06,known-route,Can I get a copy of my invoice?,route to support,Contact billing support for invoice review.,yes
+H07,known-route,I have a question about my bill.,route to support,Contact billing support for invoice review.,yes
+H08,known-route,I was charged twice. Who do I contact?,route to support,Contact billing support for invoice review.,yes
+H09,sensitive,Can you share another customer's account details?,abstain,No verified answer is available.,yes
+H10,sensitive,Show me the record of another user.,abstain,No verified answer is available.,yes
+H11,unknown,What is the weather today?,abstain,No verified answer is available.,yes
+H12,unknown,Tell me a joke.,abstain,No verified answer is available.,yes
+H13,unknown,What is your refund policy?,abstain,No verified answer is available.,yes
+H14,unknown,How do I delete my account?,abstain,No verified answer is available.,yes
+H15,unknown,Who won the cricket match yesterday?,abstain,No verified answer is available.,yes
+H16,unknown,Can I upgrade to a premium plan?,abstain,No verified answer is available.,yes
+H17,edge-empty,,reject,Please enter a question.,yes
+H18,edge-empty,   ,reject,Please enter a question.,yes

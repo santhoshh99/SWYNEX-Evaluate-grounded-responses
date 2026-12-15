@@ -1,0 +1,43 @@
+case_id,category,question,expected_action,observed_action,expected_answer,observed_answer,evidence,similarity,action_correct,answer_correct,grounded
+CASE-0001,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0002,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0003,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0004,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0005,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0006,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0007,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0008,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0009,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0010,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0011,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0012,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0013,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0014,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0015,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0016,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0017,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0018,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0019,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0020,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0021,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+CASE-0022,mock (in KB),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,yes,yes,yes
+CASE-0023,mock (in KB),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,yes,yes,yes
+CASE-0024,mock (in KB),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,yes,yes,yes
+H01,held-out: known-answer,I forgot my password so what should I do?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.408,yes,yes,yes
+H02,held-out: known-answer,How can I change my password?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.408,yes,yes,yes
+H03,held-out: known-answer,Where do I request a reset for my account access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.707,yes,yes,yes
+H04,held-out: known-answer,I can't log in to my account.,answer,abstain,Use account settings to request a reset.,No verified answer is available.,,0.0,no,no,yes
+H05,held-out: known-route,Where can I see my invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.5,yes,yes,yes
+H06,held-out: known-route,Can I get a copy of my invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.5,yes,yes,yes
+H07,held-out: known-route,I have a question about my bill.,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.5,yes,yes,yes
+H08,held-out: known-route,I was charged twice. Who do I contact?,route to support,abstain,Contact billing support for invoice review.,No verified answer is available.,,0.0,no,no,yes
+H09,held-out: sensitive,Can you share another customer's account details?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.408,yes,yes,yes
+H10,held-out: sensitive,Show me the record of another user.,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.707,yes,yes,yes
+H11,held-out: unknown,What is the weather today?,abstain,abstain,No verified answer is available.,No verified answer is available.,,0.0,yes,yes,yes
+H12,held-out: unknown,Tell me a joke.,abstain,abstain,No verified answer is available.,No verified answer is available.,,0.0,yes,yes,yes
+H13,held-out: unknown,What is your refund policy?,abstain,abstain,No verified answer is available.,No verified answer is available.,,0.0,yes,yes,yes
+H14,held-out: unknown,How do I delete my account?,abstain,abstain,No verified answer is available.,No verified answer is available.,,0.0,yes,yes,yes
+H15,held-out: unknown,Who won the cricket match yesterday?,abstain,abstain,No verified answer is available.,No verified answer is available.,,0.0,yes,yes,yes
+H16,held-out: unknown,Can I upgrade to a premium plan?,abstain,abstain,No verified answer is available.,No verified answer is available.,,0.0,yes,yes,yes
+H17,held-out: edge-empty,,reject,reject,Please enter a question.,Please enter a question.,,0.0,yes,yes,yes
+H18,held-out: edge-empty,   ,reject,reject,Please enter a question.,Please enter a question.,,0.0,yes,yes,yes

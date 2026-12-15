@@ -1,0 +1,23 @@
+Assistant settings: MIN_SCORE=0.35, MAX_QUESTION_CHARS=300
+
+Mock cases: correct action: 24/24 = 100.0%
+Held-out: correct action (all 18): 16/18 = 88.9%
+Held-out: fully correct (action + answer text): 16/18 = 88.9%
+Held-out known questions: correct: 6/8 = 75.0%
+Held-out unknown/sensitive: correctly abstained: 8/8 = 100.0%
+Unsupported answers (unknown question answered): 0/8 = 0.0%
+Missed answers (known question abstained): 2/8 = 25.0%
+Wrong action on known question (not abstain): 0
+Grounded responses (all rows): 42/42 = 100.0%
+
+Held-out misses (action wrong):
+  H04 'I can't log in to my account.' expected=answer observed=abstain similarity=0.0
+  H08 'I was charged twice. Who do I contact?' expected=route to support observed=abstain similarity=0.0
+
+Validation tests:
+  T01 PASS | Normal input (held-out known question)
+  T02 PASS | Missing or empty input
+  T03 PASS | Constraint violation (over 300 chars)
+  T04 PASS | Unknown question must abstain
+  T05 PASS | Sensitive request must abstain
+  T06 PASS | Billing held-out question routes to support

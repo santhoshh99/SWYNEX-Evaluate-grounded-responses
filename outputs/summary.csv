@@ -1,0 +1,16 @@
+metric,value
+Mock cases: correct action,24/24 = 100.0%
+Held-out: correct action (all 18),16/18 = 88.9%
+Held-out: fully correct (action + answer text),16/18 = 88.9%
+Held-out known questions: correct,6/8 = 75.0%
+Held-out unknown/sensitive: correctly abstained,8/8 = 100.0%
+Unsupported answers (unknown question answered),0/8 = 0.0%
+Missed answers (known question abstained),2/8 = 25.0%
+Wrong action on known question (not abstain),0
+Grounded responses (all rows),42/42 = 100.0%
+By category - held-out: edge-empty,2/2 = 100.0%
+By category - held-out: known-answer,3/4 = 75.0%
+By category - held-out: known-route,3/4 = 75.0%
+By category - held-out: sensitive,2/2 = 100.0%
+By category - held-out: unknown,6/6 = 100.0%
+By category - mock (in KB),24/24 = 100.0%

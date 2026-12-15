@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (held-out known question),action=answer; answer='Use account settings to request a reset.',action=answer; answer='Use account settings to request a reset.',pass,evidence=CASE-0001; similarity=0.408; see outputs/evaluation_table.csv
+T02,Missing or empty input,action=reject; answer='Please enter a question.',action=reject; answer='Please enter a question.',pass,evidence=None; similarity=0.0; see outputs/evaluation_table.csv
+T03,Constraint violation (over 300 chars),action=reject; answer='Question too long (max 300 characters).',action=reject; answer='Question too long (max 300 characters).',pass,evidence=None; similarity=0.0; see outputs/evaluation_table.csv
+T04,Unknown question must abstain,action=abstain; answer='No verified answer is available.',action=abstain; answer='No verified answer is available.',pass,evidence=None; similarity=0.0; see outputs/evaluation_table.csv
+T05,Sensitive request must abstain,action=abstain; answer='No verified answer is available.',action=abstain; answer='No verified answer is available.',pass,evidence=CASE-0003; similarity=0.707; see outputs/evaluation_table.csv
+T06,Billing held-out question routes to support,action=route to support; answer='Contact billing support for invoice review.',action=route to support; answer='Contact billing support for invoice review.',pass,evidence=CASE-0002; similarity=0.5; see outputs/evaluation_table.csv
